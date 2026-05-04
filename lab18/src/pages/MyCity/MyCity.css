@@ -1,0 +1,103 @@
+.city {
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #f5f7fb;
+}
+
+.city-hero {
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+
+  background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+              url("https://source.unsplash.com/1600x900/?village,ukraine");
+
+  background-size: cover;
+  background-position: center;
+
+  padding: 20px;
+}
+
+.city-hero h1 {
+  font-size: 44px;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.city-hero p {
+  max-width: 700px;
+  margin-top: 10px;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.city-content {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.city-content section {
+  background: white;
+  margin-bottom: 25px;
+  padding: 25px;
+
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+
+  transition: 0.3s ease;
+}
+
+.city-content section:hover {
+  transform: translateY(-4px);
+}
+
+.city-content h2 {
+  margin-bottom: 12px;
+  color: #1e3c72;
+  font-size: 22px;
+}
+
+.city-content p {
+  line-height: 1.7;
+  font-size: 15px;
+  color: #333;
+}
+
+.city-content ul {
+  padding-left: 20px;
+}
+
+.city-content li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.video-wrapper {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+.video-wrapper video {
+  width: 100%;
+  max-width: 650px;
+
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+@media (max-width: 768px) {
+  .city-hero h1 {
+    font-size: 32px;
+  }
+
+  .city-content section {
+    padding: 18px;
+  }
+}

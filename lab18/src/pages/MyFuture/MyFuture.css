@@ -1,0 +1,76 @@
+.future {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* заголовок */
+.future h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* 🔥 таймлайн */
+.timeline {
+  position: relative;
+  margin-left: 20px;
+  padding-left: 20px;
+}
+
+/* вертикальна лінія */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: #1e3c72;
+}
+
+/* елемент */
+.timeline-item {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+/* кружок */
+.circle {
+  position: absolute;
+  left: -10px;
+  top: 5px;
+
+  width: 20px;
+  height: 20px;
+  background: #1e3c72;
+  border-radius: 50%;
+}
+
+/* контент */
+.content {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.content:hover {
+  transform: translateY(-5px);
+}
+
+.content h3 {
+  margin-bottom: 10px;
+  color: #1e3c72;
+}
+
+/* 🔹 цитата */
+.quote {
+  margin-top: 40px;
+  text-align: center;
+  font-style: italic;
+  font-size: 18px;
+  color: #555;
+}
